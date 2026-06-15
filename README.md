@@ -2,7 +2,8 @@
 
 [中文](./README-cn.md)
 
-AIDA-AUDIT is a powerful tool designed to bridge the gap between IDA Pro binary analysis and modern AI-assisted workflows. It provides a seamless way to export analysis data from IDA Pro and explore it through a rich Web UI or programmatically via the Model Context Protocol (MCP).
+AIDA-AUDIT: IDA Pro + MCP + AI agents for streamlined binary audit.
+
 
 ## Screenshots
 
