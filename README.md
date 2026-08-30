@@ -1,3 +1,5 @@
+
+
 # AIDA-AUDIT
 
 [中文](./README-cn.md)
@@ -238,5 +240,5 @@ AIDA-AUDIT includes a sophisticated intelligent agent system designed to automat
 *   `devdocs/`: Design documentation and API specifications.
 
 ### Running in Development Mode
-1.  **Backend**: `cd backend && uvicorn aida-audit.server_cmd:app --reload`
+1.  **Backend**: `cd backend && uvicorn aida_audit.server_cmd:app --reload`
 2.  **Frontend**: `cd frontend && npm run dev`
